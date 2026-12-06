@@ -74,5 +74,5 @@ Color=$text
 # --- general options ---
 
 [General]
-Description=$name – $description
+Description=$name
 Opacity=1
